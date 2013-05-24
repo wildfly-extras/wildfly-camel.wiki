@@ -41,7 +41,7 @@ For more details, see [Configuring Maven](http://community.jboss.org/docs/DOC-15
 
 ### Build with Maven
 
-When you see a reference to a WildFly snapshot in the [main pom](https://github.com/tdiesler/wildfly-camel/blob/master/pom.xml) you need to build wildly [camel branch](https://github.com/tdiesler/wildfly/tree/camel) first.
+When you see a reference to a WildFly snapshot in the [main pom](https://github.com/tdiesler/wildfly-camel/blob/master/pom.xml#L41) you need to build wildly [camel branch](https://github.com/tdiesler/wildfly/tree/camel) first.
 
     git clone -b camel git://github.com/tdiesler/wildfly.git
     mvn clean install
