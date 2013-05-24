@@ -48,7 +48,41 @@ An abstract feature is a set of entries in the Repository. Here is an example of
           <attribute name="type" value="abstract" />
         </capability>
         <requirement namespace="maven.identity">
-          <attribute name="maven.identity" value="org.apache.camel:camel-jms:jar:@version.apache.camel@" />
+          <attribute name="maven.identity" value="org.apache.camel:camel-jms:jar:2.11.0" />
         </requirement>
       </resource>
     </repository>
+
+### Feature Provisioning
+
+The provisioning subsystem in WildFly does not yet have a management API. Therefore we currently do the provisioning on-demand from our integration test cases.
+
+All camel components are distributed as OSGi bundles. Initially, we don't want to introduce a dependency on OSGi however. Therefore we provision these components as wildfly modules rather than OSGi bundles.
+
+#### The human wiring dilemma
+
+The camel-jms component has a number of dependencies that are expressed according to the OSGi standard in the manifest. WildFly works with named dependencies to modules. It is therefore necessary to do a mapping from OSGi metadata to WildFly module identities. How this mapping can get done reliably and automatically is currently unknown. 
+
+We therefore use an additional jboss-deployment-structure.xml descriptor that provides the missing dependency metadata
+
+    <jboss-deployment-structure xmlns="urn:jboss:deployment-structure:1.2">
+        <deployment>
+            <resources>
+                <resource-root path="camel-jms.jar" use-physical-code-source="true"/>
+            </resources>
+            <dependencies>
+                <module name="javax.api"/>
+                <module name="javax.jms.api"/>
+                <module name="org.apache.camel.core"/>
+                <module name="org.springframework.beans"/>
+                <module name="org.springframework.context"/>
+                <module name="org.springframework.core"/>
+                <module name="org.springframework.jms"/>
+                <module name="org.springframework.transaction"/>
+                <module name="org.slf4j"/>
+            </dependencies>
+            <module-alias name="org.apache.camel.component.jms"/>
+        </deployment>
+    </jboss-deployment-structure>
+    
+It is worth mentioning that these module dependencies have been defined manually and there is no guarantee that this is the complete set. It is feasible that there is a code path in camel-jms that causes a class load from a package that is not part of the set above. 
