@@ -57,7 +57,7 @@ An abstract feature is a set of entries in the Repository. Here is an example of
 
 The provisioning subsystem in WildFly does not yet have a management API. Therefore we currently do the provisioning on-demand from our integration test cases.
 
-All camel components are distributed as OSGi bundles. Initially, we don't want to introduce a dependency on OSGi however. Therefore we provision these components as wildfly modules rather than OSGi bundles.
+All camel components are distributed as OSGi bundles. Initially, we don't want to introduce a dependency on OSGi however. Therefore we provision these components as WildFly modules rather than OSGi bundles.
 
 #### The human wiring dilemma
 
