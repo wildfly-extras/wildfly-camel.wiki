@@ -1,1 +1,23 @@
-TODO
+The ResourceProvisioner is a service available in WildFly that ties the Resolver, Environment and Repository together. 
+
+#### Environment
+
+The Environment hold the runtime state of installed Resources. A Resource has associated Capabilities and Requirements. Capabilities and Requirements are namespace qualified and can have associated attributes and directives.
+
+#### Resolver
+
+The Resolver is a stateless component that can find a consistent wiring solution for given set of Resources with their associated Capabilities and Requirements.
+
+#### Repository
+
+The Repository holds the complete set of Resources that can be installed into the Environment. A Repository can delegate to other Repositories. For a given set of Requirements, the Repository returns the Capabilities that potentially qualify for a wiring solution.
+
+#### ResourceProvisioner
+
+For a given a set of Requirements the ResourceProvisioner first checks if the Environment already contains Capabilities that match. For the remaining set of Requirements if obtains the Resources that can provide matching Capabilities from the Repository. It installs these Resources into a copy of the Environment and lets the Resolver find a wiring solution. Installed Resource might come with additional Requirements that must also be satisfied. The ResourceProvisioner processes these Requirements recursively like above until there are no unsatisfied requirements left.
+
+The result of this no-impact analysis is a set the Resources that need to get installed into the runtime to provide the capabilities originally asked for.
+
+### Standard APIs
+
+The [OSGi R5 Specification](https://www.osgi.org/members/svn/documents/trunk/project/r5/osgi.core-5.0.0.pdf) defines APIs for [Resources](http://www.osgi.org/javadoc/r5/core/org/osgi/resource/package-summary.html), [Resolver](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/resolver/package-summary.html) and [Repository](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/repository/package-summary.html).
