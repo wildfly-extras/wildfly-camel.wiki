@@ -4,5 +4,6 @@ This is the umbrella project for [Apache Camel](http://camel.apache.org) integra
 
 * [Project Infrastructure](./wiki/Project-Infrastructure)
 * [Building from Source](./wiki/Building-from-Source)
+* [Building the Server](./wiki/Building-the-Server)
 * [Running the Installer](./wiki/Running-the-Installer)
 * [Running Integration Tests](./wiki/Running-Integration-Tests)
