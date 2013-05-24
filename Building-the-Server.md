@@ -31,8 +31,6 @@ As part of the build, we also generate and auto run the [installer](./Running-th
 	
 	=========================================================================
 	
-	14:32:35,962 INFO  [org.jboss.modules] (main) JBoss Modules version 1.2.1.Final
-	14:32:36,163 INFO  [org.jboss.msc] (main) JBoss MSC version 1.1.2.Final
 	14:32:36,221 INFO  [org.jboss.as] (MSC service thread 1-6) JBAS015899: WildFly 8.0.0.Alpha2-SNAPSHOT "WildFly" starting
 	...
 	14:32:36,912 INFO  [org.jboss.as.provision] (ServerService Thread Pool -- 15) JBAS020300: Activating Provision Subsystem
