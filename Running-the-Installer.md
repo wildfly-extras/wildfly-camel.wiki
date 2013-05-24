@@ -7,3 +7,4 @@ This should produce the welcome screen
 
 <img src="images/welcome.jpg" alt="Welcome Screen" width="400px"/>
 
+On the following screens you'll be asked to select the wildfly distro that is used to install the [Camel Subsystem](https://github.com/tdiesler/wildfly-camel/tree/master/subsystem). If you're curious checkout the [install-definition.xml](https://github.com/tdiesler/wildfly-camel/blob/master/build/src/main/resources/installer/install-definition.xml) file to see what is actually being written.
