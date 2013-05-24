@@ -12,4 +12,4 @@ Currently we include and integrate with these subsystems
 * remoting
 * security
 
-As part of the build, we also generate and auto run the [installer](./wiki/Running-the-Installer) on the virgin wildfly server. This approach ensures that all integration tests can actually be run when installing Camel on the WildFly Application Server.
+As part of the build, we also generate and auto run the [installer](./Running-the-Installer) on the virgin wildfly server. This approach ensures that all integration tests can actually be run when installing Camel on the WildFly Application Server.
