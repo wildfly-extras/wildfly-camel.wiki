@@ -43,8 +43,12 @@ For more details, see [Configuring Maven](http://community.jboss.org/docs/DOC-15
 
 ### Build with Maven
 
-The command below builds the project and runs the suites:
+When you see a reference to a WildFly snapshot in the [main pom](https://github.com/tdiesler/wildfly-camel/blob/master/pom.xml) you need to build WildFly first.
 
+    git clone -b camel git://github.com/tdiesler/wildfly.git
+    mvn clean install
+
+When this is done use the command below to build the project and run the testsuite
 
 	[tdiesler@tdvaio trunk]$ mvn clean install
 	...
@@ -63,4 +67,3 @@ The command below builds the project and runs the suites:
 	[INFO] Finished at: Fri May 24 09:45:09 CEST 2013
 	[INFO] Final Memory: 85M/250M
 	[INFO] ------------------------------------------------------------------------
-
