@@ -1,1 +1,1 @@
-Welcome to the wildfly-camel wiki!
+Welcome to WildFly Camel
