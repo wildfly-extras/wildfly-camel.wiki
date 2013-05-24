@@ -1,0 +1,1 @@
+All WildFly Camel integration tests are based on [Arquillian](http://arquillian.org)  
