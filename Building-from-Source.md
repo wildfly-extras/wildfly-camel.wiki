@@ -1,6 +1,4 @@
-The WildFly Camel project has its source code hosted at [github](https://github.com/tdiesler/wildfly-camel) and is built using [Maven 3](http://maven.apache.org/).
-
-This page describes the building process for the umbrella project, the project that pulls all the subcomponents together, builds and tests the WildFly Camel integration. 
+The WildFly Camel project has its source code hosted at [github](https://github.com/tdiesler/wildfly-camel) and is built using [Maven 3](http://maven.apache.org/). This page describes the building process for the umbrella project, the project that pulls all the subcomponents together, builds and tests the WildFly Camel integration. 
 
 ### Clone from GitHub
 
