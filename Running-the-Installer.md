@@ -5,4 +5,4 @@ To run the Project Distribution installer execute the following command
 
 This should produce the welcome screen
 
-![Welcome Screen](https://raw.github.com/wiki/tdiesler/wildfly-camel/images/welcome.png)
+![Welcome Screen](https://raw.github.com/wiki/tdiesler/wildfly-camel/images/welcome.jpg)
