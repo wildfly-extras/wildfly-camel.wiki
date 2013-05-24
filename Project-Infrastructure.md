@@ -2,7 +2,7 @@
 https://github.com/tdiesler/wildfly-camel
 
 ### Issue Tracker
-https://issues.jboss.org/browse/WFCAM
+https://issues.jboss.org/browse/wfcam
 
 ### Continuos Integration
 [TODO](https://issues.jboss.org/browse/WFCAM-21)
