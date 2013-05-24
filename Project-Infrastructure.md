@@ -12,3 +12,5 @@ https://issues.jboss.org/browse/wfcam
 
 ### Forums, Lists, IRC
 [TODO](https://issues.jboss.org/browse/WFCAM-22)
+
+Meanwhile you can use [wildfly channels](http://www.wildfly.org/social/)
