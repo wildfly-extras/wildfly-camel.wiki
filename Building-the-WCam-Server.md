@@ -1,0 +1,1 @@
+The WildFly Camel Server is built using the [wildfly modular build](https://github.com/wildfly/wildfly/blob/master/build-modular/README.md) functionality to define the minimum set of subsystems and to reduce the set of binaries that are reachable. 
