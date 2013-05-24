@@ -48,7 +48,11 @@ We support execution of single tests like this
 
 ### Running tests from the IDE
 
-To run the tests from the IDE you need to set [these system properties](https://github.com/tdiesler/wildfly-camel/blob/master/itests/pom.xml#L12)
+To run the tests from the IDE you need to set these [system properties](https://github.com/tdiesler/wildfly-camel/blob/master/itests/pom.xml#L12)
 
       -Djava.util.logging.manager=org.jboss.logmanager.LogManager
       -Dwildfly.camel.home=${workspace_loc:wildfly-camel-build}/target/wildfly-camel-1.0.0-SNAPSHOT
+
+### Debugging the running Server
+
+Remote debugging can be enabled in [bin/standalone.conf](https://github.com/wildfly/wildfly/blob/master/build/src/main/resources/bin/standalone.conf)
