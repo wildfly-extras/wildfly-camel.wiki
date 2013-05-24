@@ -20,4 +20,35 @@ The result of this no-impact analysis is a set the Resources that need to get in
 
 ### Standard APIs
 
-The [OSGi R5 Specification](https://www.osgi.org/members/svn/documents/trunk/project/r5/osgi.core-5.0.0.pdf) defines APIs for [Resources](http://www.osgi.org/javadoc/r5/core/org/osgi/resource/package-summary.html), [Resolver](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/resolver/package-summary.html) and [Repository](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/repository/package-summary.html).
+The [OSGi R5 Specification](https://www.osgi.org/members/svn/documents/trunk/project/r5/osgi.core-5.0.0.pdf) defines APIs for [Resources](http://www.osgi.org/javadoc/r5/core/org/osgi/resource/package-summary.html), [Resolver](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/resolver/package-summary.html) and [Repository](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/repository/package-summary.html). The ResourceProvisioner is not part of the standard (yet).
+
+The Resource API is sufficiently abstract that it can be used independent of OSGi. 
+
+### WildFly Camel Features
+
+An abstract feature is a set of entries in the Repository. Here is an example of the [camel-jms](http://camel.apache.org/jms.html) feature   
+
+
+    <repository xmlns="http://www.osgi.org/xmlns/repository/v1.0.0" name="PersistentRepository">
+      <!-- 
+        camel.jms.feature 
+      -->
+      <resource>
+        <capability namespace="module.identity">
+          <attribute name="module.identity" value="camel.jms.feature" />
+          <attribute name="type" value="abstract" />
+        </capability>
+        <requirement namespace="module.identity">
+          <attribute name="module.identity" value="org.apache.camel.component.jms" />
+        </requirement>
+      </resource>
+      <resource>
+        <capability namespace="module.identity">
+          <attribute name="module.identity" value="org.apache.camel.component.jms" />
+          <attribute name="type" value="abstract" />
+        </capability>
+        <requirement namespace="maven.identity">
+          <attribute name="maven.identity" value="org.apache.camel:camel-jms:jar:@version.apache.camel@" />
+        </requirement>
+      </resource>
+    </repository>
