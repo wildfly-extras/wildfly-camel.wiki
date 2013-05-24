@@ -5,16 +5,10 @@ https://github.com/tdiesler/wildfly-camel
 https://issues.jboss.org/browse/WFCAM
 
 ### Continuos Integration
-[TODO]
+[TODO](https://issues.jboss.org/browse/WFCAM-21)
 
 ### Downloads
-[TODO]
+[TODO](https://issues.jboss.org/browse/WFCAM-22)
 
-### Forums
-[TODO]
-
-### Lists
-[TODO]
-
-### IRC
-[TODO]
+### Forums, Lists, IRC
+[TODO](https://issues.jboss.org/browse/WFCAM-22)
