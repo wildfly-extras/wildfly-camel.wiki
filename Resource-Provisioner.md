@@ -59,7 +59,7 @@ The provisioning subsystem in WildFly does not yet have a management API. Theref
 
 All camel components are distributed as OSGi bundles. Initially, we don't want to introduce a dependency on OSGi however. Therefore we provision these components as WildFly modules rather than OSGi bundles.
 
-#### The Human Wiring Dilemma
+#### Defining WildFly dependencies 
 
 The camel-jms component has a number of dependencies that are expressed according to the OSGi standard in the manifest. WildFly works with named dependencies to modules. It is therefore necessary to do a mapping from OSGi metadata to WildFly module identities. How this mapping can get done reliably and automatically is currently unknown. 
 
@@ -85,4 +85,3 @@ We therefore use an additional jboss-deployment-structure.xml descriptor that pr
         </deployment>
     </jboss-deployment-structure>
     
-It is worth mentioning that these module dependencies have been defined manually and there is no guarantee that this is the complete set. It is feasible that there is a code path in camel-jms that causes a class load from a package that is not part of the set above. 
