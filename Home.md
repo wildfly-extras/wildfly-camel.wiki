@@ -1,4 +1,4 @@
-### Welcome to WildFly Camel
+### Welcome to Camel WildFly
 
 This is the umbrella project for [Apache Camel](http://camel.apache.org) integration with the [WildFly Application Server](http://wildfly.org). It is the home of the integration testsuite, the installer, documentation, etc.
 
