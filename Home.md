@@ -1,1 +1,1 @@
-The documentation has moved to [here](https://docs.jboss.org/author/display/wfcam/Home).
+The documentation has [moved](https://docs.jboss.org/author/display/wfcam/Home).
