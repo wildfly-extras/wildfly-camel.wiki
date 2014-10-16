@@ -1,1 +1,1 @@
-The documentation has [moved](https://docs.jboss.org/author/display/wfcam/Home).
+The documentation has [moved](http://tdiesler.gitbooks.io/wildfly-camel/content).
