@@ -1,1 +1,1 @@
-The documentation has [moved](http://tdiesler.gitbooks.io/wildfly-camel/content).
+The documentation has [moved](http://tdiesler.gitbooks.io/wildfly-camel/content/).
