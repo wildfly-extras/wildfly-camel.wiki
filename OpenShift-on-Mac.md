@@ -12,24 +12,16 @@ After you installed [boot2docker](http://boot2docker.io) you can start the Docke
 
 ```
 $ boot2docker up
-...
-To connect the Docker client to the Docker daemon, please set:
-    export DOCKER_HOST=tcp://192.168.59.103:2376
-    export DOCKER_CERT_PATH=/Users/tdiesler/.boot2docker/certs/boot2docker-vm
-    export DOCKER_TLS_VERIFY=1
+```
+
+To work with docker in other terminal sessions we need to set a few environment variables. This can be done via `vi ~/.profile`
+
+```
+export DOCKER_TLS_VERIFY=1
+export DOCKER_IP=`boot2docker ip 2> /dev/null`
+export DOCKER_HOST=tcp://$DOCKER_IP:2376
+export DOCKER_CERT_PATH=~/.boot2docker/certs/boot2docker-vm
 ```
 
 After you set those environment variables, you can run `docker info` to verify your Docker installation.
-
-```
-$ docker info
-Containers: 21
-Images: 132
-Storage Driver: aufs
- Root Dir: /mnt/sda1/var/lib/docker/aufs
- Dirs: 174
-Execution Driver: native-0.2
-Kernel Version: 3.16.4-tinycore64
-Operating System: Boot2Docker 1.3
-```
 
