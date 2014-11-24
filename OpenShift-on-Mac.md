@@ -33,7 +33,7 @@ Now we can start OpenShift Origin as a Docker container
 $ docker run -v /var/run/docker.sock:/var/run/docker.sock --net=host --privileged openshift/origin start
 ```
 
-Once the OpenShift container is started, we can run:
+We can verify the OpenShift version like this
 
 ```
 $ docker run -i --net=host openshift/origin version
