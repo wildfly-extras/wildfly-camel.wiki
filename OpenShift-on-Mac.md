@@ -25,3 +25,10 @@ export DOCKER_CERT_PATH=~/.boot2docker/certs/boot2docker-vm
 
 After you set those environment variables, you can run `docker info` to verify your Docker installation.
 
+### Starting OpenShift Origin
+
+Now we can start OpenShift Origin as a Docker container
+
+```
+$ docker run -v /var/run/docker.sock:/var/run/docker.sock --net=host --privileged openshift/origin start
+```
