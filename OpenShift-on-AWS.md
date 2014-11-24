@@ -1,1 +1,0 @@
-A step by step guide to setup OpenShift V3 on AWS
