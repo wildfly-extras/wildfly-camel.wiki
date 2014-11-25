@@ -2,7 +2,7 @@ In this guide we show how to run a set of WildFly Camel servers on [OpenShift V3
 
 ![](images/architecture.png)
 
-The example architecture consists of a set of three high available (HA) servers running REST endpoints. Each server runs in a dedicated Kubernetes Pod that we access via Kubernetes Services.
+The example architecture consists of a set of three high available (HA) servers running REST endpoints. Each server runs in a dedicated [Kubernetes](http://kubernetes.io) [Pod](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/pods.md) that we access via Kubernetes [Services](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/services.md).
 
 ### Installing Docker
 
