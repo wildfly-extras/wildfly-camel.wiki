@@ -25,6 +25,12 @@ export DOCKER_CERT_PATH=~/.boot2docker/certs/boot2docker-vm
 
 After you set those environment variables, you can run `docker info` to verify your Docker installation.
 
+### Running the example Container
+
+Part of the WildFly-Camel project build is a camel-rest [example](https://github.com/wildflyext/wildfly-camel/tree/master/examples/camel-rest) that is also published as a `[wildflyext/example-camel-rest](https://registry.hub.docker.com/u/wildflyext/example-camel-rest/)` image.
+
+```
+```
 ### Starting OpenShift Origin
 
 Now we can start OpenShift Origin as a Docker container
