@@ -76,7 +76,7 @@ KUBE="docker run --rm -i --net=host openshift/origin kube"
 $KUBE apply -c http://git.io/xxWK2g
 ```
 
-In order to test out the application, we need the IP address of the Pod containing our three Wildfly app servers. To get the IP run:
+In order to test out the application, we need the IP address of the Pod containing our three WildFly-Camel servers. To get the IP run:
 
 ```
 $KUBE list services
