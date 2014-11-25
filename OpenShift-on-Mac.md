@@ -32,7 +32,7 @@ Part of the WildFly-Camel project build is a [camel-rest](https://github.com/wil
 You can run this container like this
 
 ```
-docker run --rm -ti --name rest-example -p 8080:8080 wildflyext/example-camel-rest
+docker run --rm -ti --name example -p 8080:8080 wildflyext/example-camel-rest
 ```
 
 and access the REST endpoint on [http://192.168.59.103:8080/example-camel-rest/rest/greet/hello/Kermit]
