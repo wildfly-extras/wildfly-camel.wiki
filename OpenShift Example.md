@@ -27,7 +27,7 @@ export DOCKER_CERT_PATH=~/.boot2docker/certs/boot2docker-vm
 
 After you set those environment variables, you can run `docker info` to verify your Docker installation.
 
-### Running the Standalone Container
+### REST Endpoint Standalone
 
 Part of the WildFly-Camel project is a [camel-rest](https://github.com/wildflyext/wildfly-camel/tree/master/examples/camel-rest) example that is also published as a [wildflyext/example-camel-rest](https://registry.hub.docker.com/u/wildflyext/example-camel-rest/) image.
 
@@ -57,16 +57,16 @@ openshift version 0.1, build 725d9ca
 kubernetes v0.4-dev
 ```
 
-### Starting the camel-jaxrs example application
+### REST Endpoint Replicated
 
-With OpenShift started we can now ask Kubernetes to create a pod containing three camel-jaxrs Wildfly app server instances. The Kubernetes JSON configuration can be found [here](http://git.io/xxWK2g).
+With OpenShift started we can now ask Kubernetes to create a Pod containing three example-camel-rest container instances. The Kubernetes JSON configuration can be found [here](http://git.io/xxWK2g).
 
 ```
 KUBE="docker run --rm -i --net=host openshift/origin kube"
 $KUBE apply -c http://git.io/xxWK2g
 ```
 
-In order to test out the application, we need the IP address of the pod containing our three Wildfly app servers. To get the IP run:
+In order to test out the application, we need the IP address of the Pod containing our three Wildfly app servers. To get the IP run:
 
 ```
 $KUBE list services
