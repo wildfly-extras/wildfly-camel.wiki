@@ -2,7 +2,7 @@ In this guide we show how to run a set of WildFly Camel servers on [OpenShift V3
 
 ![](images/architecture.png)
 
-The example architecture consists of a set of three high available (HA) servers running REST endpoints. Each of them connects to a backend server running a JPA data base. Because this is an example about WildFly Camel, we use Camel routes from the REST endpoints to connect to the JPA backend.
+The example architecture consists of a set of three high available (HA) servers running REST endpoints. Each server runs in a dedicated Kubernetes Pod that we access via Kubernetes Services.
 
 ### Installing Docker
 
