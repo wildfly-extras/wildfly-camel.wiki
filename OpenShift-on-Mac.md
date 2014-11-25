@@ -27,10 +27,18 @@ After you set those environment variables, you can run `docker info` to verify y
 
 ### Running the example Container
 
-Part of the WildFly-Camel project build is a camel-rest [example](https://github.com/wildflyext/wildfly-camel/tree/master/examples/camel-rest) that is also published as a `[wildflyext/example-camel-rest](https://registry.hub.docker.com/u/wildflyext/example-camel-rest/)` image.
+Part of the WildFly-Camel project build is a [camel-rest](https://github.com/wildflyext/wildfly-camel/tree/master/examples/camel-rest) example that is also published as a [wildflyext/example-camel-rest](https://registry.hub.docker.com/u/wildflyext/example-camel-rest/) image.
+
+You can run this container like this
 
 ```
+docker run --rm -ti --name rest-example -p 8080:8080 wildflyext/example-camel-rest
 ```
+
+and access the REST endpoint on [http://192.168.59.103:8080/example-camel-rest/rest/greet/hello/Kermit]
+
+> Note, the IP is the network address of the boot2docker VM. It is returned by `boot2docker ip`  
+
 ### Starting OpenShift Origin
 
 Now we can start OpenShift Origin as a Docker container
