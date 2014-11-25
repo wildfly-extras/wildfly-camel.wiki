@@ -29,12 +29,28 @@ kubernetes v0.4-dev
 With OpenShift started we can now ask Kubernetes to create a pod containing three camel-jaxrs Wildfly app server instances. The Kubernetes JSON configuration can be found [here](http://git.io/xxWK2g).
 
 ```
-docker run --rm -i --net=host openshift/origin kube apply -c http://git.io/xxWK2g
-```
-
-If you get bored of repeatedly typing the 'docker run' statements, you can simply things by:
-
-```
 KUBE="docker run --rm -i --net=host openshift/origin kube"
 $KUBE apply -c http://git.io/xxWK2g
 ```
+
+In order to test out the application, we need the IP address of the pod containing our three Wildfly app servers. To get the IP run:
+
+```
+$KUBE list services
+```
+
+You should see some output on the console like the following:
+
+```
+Name                    Labels              Selector                                  IP                  Port
+----------              ----------          ----------                                ----------          ----------
+kubernetes                                  component=apiserver,provider=kubernetes   172.121.17.2        443
+kubernetes-ro                               component=apiserver,provider=kubernetes   172.121.17.1        80
+wildfly-camel-service                       name=wildfly-camel-rest-pod               172.121.17.3        8081
+```
+
+The last entry in the list named 'wildfly-camel-service' is our pod running the camel-rest demo. The IP address is 172.121.17.3 and the host port is 8081. With this information, you can open a browser and hit the Camel REST endpoint URL:
+
+http://172.121.17.3:8081/example-camel-rest/rest/greet/hello/kermit
+
+You should see a greeting displayed in the browser of 'Hello kermit'.
