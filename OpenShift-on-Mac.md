@@ -25,7 +25,7 @@ export DOCKER_CERT_PATH=~/.boot2docker/certs/boot2docker-vm
 
 After you set those environment variables, you can run `docker info` to verify your Docker installation.
 
-### Running the example Container
+### Running the Standalone Container
 
 Part of the WildFly-Camel project build is a [camel-rest](https://github.com/wildflyext/wildfly-camel/tree/master/examples/camel-rest) example that is also published as a [wildflyext/example-camel-rest](https://registry.hub.docker.com/u/wildflyext/example-camel-rest/) image.
 
