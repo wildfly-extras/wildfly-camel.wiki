@@ -1,3 +1,3 @@
 ## Developer Material
 
-* [Release Procedure]
+* [Release Procedure](Release Procedure)
