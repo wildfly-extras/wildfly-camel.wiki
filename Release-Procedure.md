@@ -43,9 +43,9 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 ## Publish the docker images
 
-1. Build and publish the `wildflyext/wildfly-camel:[version]` image
-2. Publish the `wildflyext/wildfly-camel` image as latest
-3. Publish the `wildflyext/example-camel-rest` image as latest
+1. Build and push the `wildflyext/wildfly-camel:[version]` image
+2. Push the `wildflyext/wildfly-camel` image as latest
+3. Push the `wildflyext/example-camel-rest` image as latest
 
 ## Announce the release
 
