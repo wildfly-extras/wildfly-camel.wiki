@@ -4,7 +4,7 @@ We do a release cycle of approximately eight weeks per minor release.
  
 To improve the predictability of releases we follow these rules:
 
-## The Release Cycle
+## The release cycle
 
 ```
 ---------------------------------
@@ -41,13 +41,13 @@ At the end of W2 there are no more issues added to a release. Development contin
 8. Attach the wildfly-camel-patch to the github release
 9. Publish the github release
 
-## Publish the Docker images
+## Publish the docker images
 
 1. Build and publish the `wildflyext/wildfly-camel:[version]` image
 2. Publish the `wildflyext/wildfly-camel` image as latest
 3. Publish the `wildflyext/example-camel-rest` image as latest
 
-## Announe the Release
+## Announe the release
 
 1. Post a message to thecore@redhat.com
 2. Post a message to fuse-engineering@redhat.com
