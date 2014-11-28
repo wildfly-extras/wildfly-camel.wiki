@@ -23,24 +23,31 @@ W8 QA, Docs, Packaging
 
 At the end of W2 there are no more issues added to a release. Development continues in master until we reach code freeze at the end of W6. At the end of W6 there should only be stability or documentation related issues left unresolved. Work unrelated to the release must happen in another branch. Finally we do a maven release from master.
 
-## Doing the actual Release
+## Release the documentation
 
 1. Align the version on the [documentation frontpage](https://github.com/wildflyext/wildfly-camel-book/blob/master/README.md)
 2. Build the final GitBook and draft a [book release](https://github.com/wildflyext/wildfly-camel-book/releases)
 3. Attach the final binaries and publish the book release
-4. Prepend relevant changes to the [changelog](Changelog.md)
-5. Prepare the maven release `mvn release:prepare -Dts.all`
-6. Perform the maven release `mvn release:perform -Dts.all`
-7. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
-8. Draft a [new release](https://github.com/wildflyext/wildfly-camel/releases) in github
-9. Add release notes to the github release
-10. Attach the wildfly-camel-patch to the github release
-11. Build and publish the `wildflyext/wildfly-camel:[version]` docker image
-12. Publish the `wildflyext/wildfly-camel` docker image as latest
-13. Publish the `wildflyext/example-camel-rest` docker image as latest
-14. Publish the github release
 
-## Announcing the Release
+## Release the binaries
+
+1. Close the issue [milestone](https://github.com/wildflyext/wildfly-camel/milestones)
+2. Prepend relevant changes to the [changelog](Changelog.md)
+3. Prepare the maven release `mvn release:prepare -Dts.all`
+4. Perform the maven release `mvn release:perform -Dts.all`
+5. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
+6. Draft a [new release](https://github.com/wildflyext/wildfly-camel/releases) in github
+7. Add release notes to the github release
+8. Attach the wildfly-camel-patch to the github release
+9. Publish the github release
+
+## Publish the Docker images
+
+1. Build and publish the `wildflyext/wildfly-camel:[version]` image
+2. Publish the `wildflyext/wildfly-camel` image as latest
+3. Publish the `wildflyext/example-camel-rest` image as latest
+
+## Announe the Release
 
 1. Post a message to thecore@redhat.com
 2. Post a message to fuse-engineering@redhat.com
