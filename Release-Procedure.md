@@ -47,7 +47,7 @@ At the end of W2 there are no more issues added to a release. Development contin
 2. Publish the `wildflyext/wildfly-camel` image as latest
 3. Publish the `wildflyext/example-camel-rest` image as latest
 
-## Announe the release
+## Announce the release
 
 1. Post a message to thecore@redhat.com
 2. Post a message to fuse-engineering@redhat.com
