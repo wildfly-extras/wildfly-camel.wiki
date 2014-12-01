@@ -52,7 +52,7 @@ At the end of W2 there are no more issues added to a release. Development contin
 1. Post a message to thecore@redhat.com
 2. Post a message to fuse-engineering@redhat.com
 3. Post a message to https://developer.jboss.org/en/products/fuse
-4. Post a message to https://developer.jboss.org/en/products/eap
+4. Post a message to https://developer.jboss.org/en/wildfly
 5. Post a message to users@camel.apache.org
 6. Post a message to dev@camel.apache.org
 7. Go and have a celebration
