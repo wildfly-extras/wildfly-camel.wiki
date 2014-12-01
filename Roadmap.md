@@ -9,23 +9,22 @@ The expected release date is **01-Feb-2015**.
 
 * Camel Insight integration
 * OpenShift v3 example
-* camel-atom
-* camel-bindy
-* camel-ftp
-* camel-hl7
-* camel-mail
-* camel-mina2
-* camel-mqtt
-* camel-mvel
-* camel-netty
-* camel-ognl
+* Provide camel-atom integration
+* Provide camel-bindy integration
+* Provide camel-ftp integration
+* Provide camel-hl7 integration
+* Provide camel-mail integration
+* Provide camel-mina2 integration
+* Provide camel-mqtt integration
+* Provide camel-mvel integration
+* Provide camel-netty integration
+* Provide camel-ognl integration
 
 Camel Component wish list
 
-* camel-quartz
-* camel-rss
-* camel-saxon
-* camel-script
-* camel-soap
-* camel-spring
-* camel-sql
+* Provide camel-quartz integration
+* Provide camel-rss integration
+* Provide camel-saxon integration
+* Provide camel-script integration
+* Provide camel-soap integration
+* Provide camel-sql integration
