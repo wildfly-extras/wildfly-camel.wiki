@@ -7,24 +7,27 @@ The expected release date is **01-Feb-2015**.
 
 ### Features
 
-* Camel Insight integration
-* OpenShift v3 example
-* Provide camel-atom integration
-* Provide camel-bindy integration
-* Provide camel-ftp integration
-* Provide camel-hl7 integration
-* Provide camel-mail integration
-* Provide camel-mina2 integration
-* Provide camel-mqtt integration
-* Provide camel-mvel integration
-* Provide camel-netty integration
-* Provide camel-ognl integration
+* [#39][39] Camel Insight integration
+* [#75][75] OpenShift v3 example
+* [#21][21] Provide camel-atom integration
+* [#22][22] Provide camel-bindy integration
+* [#23][23] Provide camel-ftp integration
+* [#24][24] Provide camel-hl7 integration
+* [#26][26] Provide camel-mail integration
+* [#27][27] Provide camel-mina2 integration
+* [#28][28] Provide camel-mqtt integration
+* [#29][29] Provide camel-mvel integration
+* [#30][30] Provide camel-netty integration
+* [#31][31] Provide camel-ognl integration
 
-#### Wishlist/Deferred Functionality
+The current wish list for future functionality includes ...
 
-* Provide camel-quartz integration
-* Provide camel-rss integration
-* Provide camel-saxon integration
-* Provide camel-script integration
-* Provide camel-soap integration
-* Provide camel-sql integration
+* [#41][41] Include Jolokia MXBean Proxy API
+* [#32][32] Provide camel-quartz integration
+* [#33][33] Provide camel-rss integration
+* [#34][34] Provide camel-saxon integration
+* [#35][35] Provide camel-script integration
+* [#36][36] Provide camel-soap integration
+* [#37][37 ]Provide camel-sql integration
+
+[39]: ../issues/33
