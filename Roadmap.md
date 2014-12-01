@@ -30,4 +30,22 @@ The current wish list for future functionality includes ...
 * [#36][36] Provide camel-soap integration
 * [#37][37 ]Provide camel-sql integration
 
-[39]: ../issues/33
+[39]: ../issues/39
+[75]: ../issues/75
+[21]: ../issues/21
+[22]: ../issues/22
+[23]: ../issues/23
+[26]: ../issues/26
+[27]: ../issues/27
+[28]: ../issues/28
+[29]: ../issues/29
+[30]: ../issues/30
+[31]: ../issues/31
+
+[41]: ../issues/41
+[32]: ../issues/32
+[33]: ../issues/33
+[34]: ../issues/34
+[35]: ../issues/35
+[36]: ../issues/36
+[37]: ../issues/37
