@@ -8,7 +8,7 @@ The expected release date is **01-Feb-2015**.
 ### Features
 
 * Camel Insight integration
-* OpenShift example
+* OpenShift v3 example
 * camel-atom
 * camel-bindy
 * camel-ftp
