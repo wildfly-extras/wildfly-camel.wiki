@@ -20,7 +20,7 @@ The expected release date is **01-Feb-2015**.
 * Provide camel-netty integration
 * Provide camel-ognl integration
 
-Camel Component wish list
+#### Wishlist/Deferred Functionality
 
 * Provide camel-quartz integration
 * Provide camel-rss integration
