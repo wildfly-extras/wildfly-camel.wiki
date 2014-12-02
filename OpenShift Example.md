@@ -1,11 +1,3 @@
-### Content
-
-* [Introduction](OpenShift-Example#introduction)
-* [Installing Docker](OpenShift-Example#installing-docker)
-* [REST Endpoint Standalone](OpenShift-Example#rest-endpoint-standalone)
-* [Starting OpenShift Origin](OpenShift-Example#starting-openshift-origin)
-* [REST Endpoint Replicated](OpenShift-Example#rest-endpoint-replicated)
-
 ### Introduction
 
 In this guide we show how to run a set of WildFly Camel servers on [OpenShift V3](https://github.com/openshift/origin). Target platforms are iOS and Fedora. When done, we have a set of portable [Docker](https://www.docker.io/) containers that can be deployed onto a production platform.
@@ -56,7 +48,7 @@ and access the REST endpoint on http://192.168.59.103:8080/example-camel-rest/re
 Now we can start OpenShift Origin as a Docker container
 
 ```
-$ docker run -v /var/run/docker.sock:/var/run/docker.sock --net=host --privileged openshift/origin start
+$ docker run -rm -v /var/run/docker.sock:/var/run/docker.sock --net=host --privileged openshift/origin start
 ```
 
 and verify the OpenShift version 
