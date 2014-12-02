@@ -59,6 +59,32 @@ openshift version 0.1, build 725d9ca
 kubernetes v0.4-dev
 ```
 
+### Running a single Pod
+
+A simple Pod configuration for a Redis master container might look like this:
+
+```
+{
+  "apiVersion": "v1beta1",
+  "kind": "Pod",
+  "id": "camel-master-pod",
+  "desiredState": {
+    "manifest": {
+      "version": "v1beta1",
+      "id": "camel-master-pod",
+      "containers": [{
+        "name": "camel-master",
+        "image": "wildflyext/wildfly-camel",
+        "ports": [{ "name": "wildfly-camel", "containerPort": 8080 }]
+      }]
+    }
+  },
+  "labels": { "name": "camel", "role": "master" }
+}
+```
+
+<script src="https://gist.github.com/tdiesler/b151749599212312e478.js"></script>
+
 ### REST Endpoint Replicated
 
 With OpenShift started we can now ask Kubernetes to create a Pod containing three example-camel-rest container instances. The Kubernetes JSON configuration can be found [here](http://git.io/xxWK2g).
