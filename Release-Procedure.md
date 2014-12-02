@@ -47,7 +47,7 @@ At the end of W2 there are no more issues added to a release. Development contin
 2. Set the next EAP version (e.g `2.1.0-redhat-640001-SNAPSHOT`)
 3. Prepare the EAP maven release `mvn release:prepare -Dts.all`
 4. Perform the EAP maven release `mvn release:perform -Dts.all`
-5. Promote the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
+5. Promote (instead of release) the artefacts in Nexus
 6. Draft a [new release](https://github.com/jboss-fuse/wildfly-camel/releases) in github
 7. Reference the release note from the public release
 8. Attach the wildfly-camel-patch to the github release
