@@ -25,19 +25,31 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 ## Release the documentation
 
-1. Align the version on the [documentation frontpage](https://github.com/wildflyext/wildfly-camel-book/blob/master/README.md)
-2. Build the final GitBook and draft a [book release](https://github.com/wildflyext/wildfly-camel-book/releases)
+1. Align the version on the [documentation frontpage](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/README.md)
+2. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
 3. Attach the final binaries and publish the book release
 
 ## Release the binaries
 
-1. Close the issue [milestone](https://github.com/wildflyext/wildfly-camel/milestones)
+1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
 2. Prepend relevant changes to the [changelog](Changelog.md)
 3. Prepare the maven release `mvn release:prepare -Dts.all`
 4. Perform the maven release `mvn release:perform -Dts.all`
 5. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
-6. Draft a [new release](https://github.com/wildflyext/wildfly-camel/releases) in github
+6. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in github
 7. Add release notes to the github release
+8. Attach the wildfly-camel-patch to the github release
+9. Publish the github release
+
+## Release the EAP binaries
+
+1. Rebase the EAP branch on onto the tag
+2. Set the next EAP version (e.g `2.1.0-redhat-640001-SNAPSHOT`)
+3. Prepare the EAP maven release `mvn release:prepare -Dts.all`
+4. Perform the EAP maven release `mvn release:perform -Dts.all`
+5. Promote the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
+6. Draft a [new release](https://github.com/jboss-fuse/wildfly-camel/releases) in github
+7. Reference the release note from the public release
 8. Attach the wildfly-camel-patch to the github release
 9. Publish the github release
 
