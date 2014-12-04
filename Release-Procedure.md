@@ -43,7 +43,7 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 ## Release the EAP binaries
 
-1. Rebase the EAP branch on onto the tag
+1. Rebase the EAP branch on top of the tag
 2. Set the next EAP version (e.g `2.1.0-redhat-640001-SNAPSHOT`)
 3. Prepare the EAP maven release `mvn release:prepare -Dts.all`
 4. Perform the EAP maven release `mvn release:perform -Dts.all`
