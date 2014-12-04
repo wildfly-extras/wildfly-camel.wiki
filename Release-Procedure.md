@@ -26,8 +26,9 @@ At the end of W2 there are no more issues added to a release. Development contin
 ## Release the documentation
 
 1. Align the version on the [documentation frontpage](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/README.md)
-2. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
-3. Attach the final binaries and publish the book release
+2. Add the version to the compatibility matrix 
+3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
+4. Attach the final binaries and publish the book release
 
 ## Release the binaries
 
