@@ -17,7 +17,7 @@ The expected release date is **01-Feb-2015**.
 * [#26](../issues/26) Provide camel-mail integration
 * [#27](../issues/27) Provide camel-mina2 integration
 * [#28](../issues/28) Provide camel-mqtt integration
-* [#29](../issues/29) camel-mvel integration
+* [#29](../issues/29) Provide camel-mvel integration
 * [#30](../issues/30) Provide camel-netty integration
 * [#31](../issues/31) Provide camel-ognl integration
 
