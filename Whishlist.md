@@ -1,6 +1,6 @@
 The current wish list for future functionality includes ...
 
-* [#41](../issues/41) Include Jolokia MXBean Proxy API
+* [ #41](../issues/41) Include Jolokia MXBean Proxy API
 * [#162](../issues/162) Provide camel-dozer support
 * [#161](../issues/161) Provide camel-ejb support
 * [#158](../issues/158) Provide camel-http support
