@@ -1,4 +1,4 @@
-## WildFly Camel Roadmap (Draft)
+## WildFly Camel Roadmap
 
 [Milestone 2.1.0](https://github.com/wildflyext/wildfly-camel/milestones/2.1.0)
 
