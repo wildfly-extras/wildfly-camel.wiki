@@ -29,6 +29,9 @@ At the end of W2 there are no more issues added to a release. Development contin
 2. Add the version to the compatibility matrix 
 3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
 4. Attach the final binaries and publish the book release
+5. Create the next book branch
+6. Set the new book version that branch
+7. Replace references to the old branch with the next branch `git grep "/2.1/"`
 
 ## Release the binaries
 
