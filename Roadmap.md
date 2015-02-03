@@ -16,7 +16,7 @@ This is going to be the next release of the Camel subsystem for WildFly-8.x.
 * [#36](../issues/36) Provide camel-soap integration
 * [#37](../issues/37) Provide camel-sql integration
 * [#157](../issues/157) Provide camel-servlet integration
-* [#158](../issues/157) Provide camel-http integration
+* [#158](../issues/157) Provide camel-http4 integration
 * [#159](../issues/159) Provide camel-restlet integration
 * [#161](../issues/161) Provide camel-ejb integration
 * [#162](../issues/162) Provide camel-dozer integration
