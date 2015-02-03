@@ -2,7 +2,9 @@
 
 [Milestone 2.2.0](https://github.com/wildflyext/wildfly-camel/milestones/2.2.0)
 
-This is going to be the next release of the Camel subsystem for WildFly-8.x.
+This is going to be the next release of the Camel subsystem for WildFly-8.x. 
+
+The focus for this release is on integrating the remaining set of camel components that are also supported by [SwitchYard](http://switchyard.jboss.org) and a thorough security review for all camel components that work with WildFly managed endpoints (i.e. ws, rest, mail, jms)
 
 * Roadmap planning ends 16-Feb-2015
 * Expected release date is **01-Apr-2015**. 
