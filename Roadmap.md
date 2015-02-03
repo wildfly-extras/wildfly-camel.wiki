@@ -23,7 +23,7 @@ This is going to be the next release of the Camel subsystem for WildFly-8.x.
 * [#237](../issues/237) Provide camel-rest integration
 * [#245](../issues/245) Provide camel-file integration
 
-### Other Features
+### Features
 
 * [#199](../issues/199) Make set of wired camel components configurable
 * [#206](../issues/206) Provide multiple Camel config files per deployment
@@ -31,7 +31,7 @@ This is going to be the next release of the Camel subsystem for WildFly-8.x.
 * [#234](../issues/234) Add support for camel datamapper
 * [#238](../issues/238) Add support for spring boot annotation processing
 
-### Other Tasks
+### Tasks
 
 * [#248](../issues/248) Review and improve JAX-WS example
 * [#249](../issues/249) Review and improve JAX-RS example
