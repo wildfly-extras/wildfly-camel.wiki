@@ -6,8 +6,6 @@ This is going to be the next release of the Camel subsystem for WildFly-8.x.
 
 The expected release date is **01-Apr-2015**.
 
-> Roadmap planning ends on 16-Feb-2015
-
 ### Components
 
 * [#32](../issues/32) Provide camel-quartz integration
@@ -40,3 +38,5 @@ The expected release date is **01-Apr-2015**.
 * [#251](../issues/251) Provide comprehensive mail example
 
 Please also have a look at the [whish list](Whishlist), perhaps there is something on it that you would like to see in this release.
+
+> Roadmap planning ends 16-Feb-2015
