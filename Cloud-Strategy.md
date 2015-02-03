@@ -4,7 +4,7 @@
 
 In this working document we consider various topics related to WildFly-Camel in a cloud environment. It is assumed that we deploy the WildFly-Camel runtime as a [Docker Container](https://docs.docker.com/userguide/usingdocker) in container enabled cloud environment. Although [OpenShift Origin](https://www.openshift.com/products/origin) would be the preferred target environment, the solution should not preclude the usage of other container enabled cloud environments.
 
-## Building the Image
+## Build Process
 
 Currently we use a tagged version of [jboss/wildfly](https://registry.hub.docker.com/u/jboss/wildfly) as a base image and apply a rather [large patch](https://github.com/wildfly-extras/wildfly-camel/releases) to it. 
 
