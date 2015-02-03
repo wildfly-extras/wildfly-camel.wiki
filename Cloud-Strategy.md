@@ -1,6 +1,6 @@
 # WildFly-Camel Cloud Strategy 
 
-> 04-Feb-2015 Draft 
+> 04-Feb-2015 (Draft)
 
 1. [Build Process](./Cloud-Strategy#build-process)
 2. [Patching](./Cloud-Strategy#patching)
