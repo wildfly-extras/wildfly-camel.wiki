@@ -79,7 +79,7 @@ It is assumed that load balancing is handled by the cloud environment and does t
 
 ### Clustering Requirements
 
-**CLUSTER-REQ-001:** Allow clustering to work for all subsystems in Docker/Kubernetes
+**CLTR-REQ-001:** Allow clustering to work for all subsystems in Docker/Kubernetes
 
 ## Manageability
 
