@@ -49,7 +49,7 @@ It should be possible to build a customised WildFly-Camel container through Mave
 
 It should be possible to comprehensively configure a server (including adding a subsystem) through `docker build` using a Dockerfile
 
-## Rolling out Patches
+## Patching
 
 It is assumed that the release delivery is a tagged Docker image that is ready to run. In the case of WildFly-Camel that would be an image available through [wildflyext/wildfly-camel](https://registry.hub.docker.com/u/wildflyext/wildfly-camel/tags/manage). It is further assumed that users pick up the release delivery as base image and build their solution on top of it.
 
@@ -67,7 +67,7 @@ There are various more or less valid options
 
 > [TODO] Define requirements for the patch system
 
-## WildFly Clustering
+## Clustering
 
 The term clustering is used to mean various forms of server-to-server communication for state replication, master selection, load balancing, etc. Currently this is independent of the WildFly Domain mode and equally applies to multiple WildFly servers running in Standalone mode.
 
