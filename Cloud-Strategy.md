@@ -93,11 +93,11 @@ Retaining access to WildFly management (i.e. console, cli, http) in a Docker/Kub
 
 ### Management Requirements
 
-**MGMT-REQ-001:** Allow standalone/domain mode to run in Docker/Kubernetes
+**MGMT-REQ-001:** Allow standalone/domain mode to run
 
 The release deliverable should be able to run both in Standalone and in Domain mode
 
-**MGMT-REQ-002:** Disable management operations that do not apply to Docker/Kubernetes
+**MGMT-REQ-002:** Disable management operations that do not apply
 
 The management API should not allow access to operations or subtrees of the management model that do not apply to managed cloud environments (i.e. network configuration, adding servers, etc)
 
