@@ -27,7 +27,7 @@ In the context of layered products, but also when building customised production
 2. forces use of default configuration plus Camel subsystem
 3. specific use of add-user hardcoded 
 
-### Build System Requirements 
+### Build Process Requirements 
 
 **BUILD-REQ-001:** Allow Camel to be added to an existing configuration
 
