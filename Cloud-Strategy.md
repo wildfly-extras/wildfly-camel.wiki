@@ -2,10 +2,10 @@
 
 > 04-Feb-2015 Draft 
 
-[1. Build Process](./Cloud-Strategy#build-process)
-[2. Patching](./Cloud-Strategy#patching)
-[3. Clustering](./Cloud-Strategy#clustering)
-[4. Manageability](./Cloud-Strategy#manageability)
+1. [Build Process](./Cloud-Strategy#build-process)
+2. [Patching](./Cloud-Strategy#patching)
+3. [Clustering](./Cloud-Strategy#clustering)
+4. [Manageability](./Cloud-Strategy#manageability)
 
 In this working document we consider various topics related to WildFly-Camel in a cloud environment. It is assumed that we deploy the WildFly-Camel runtime as a [Docker Container](https://docs.docker.com/userguide/usingdocker) in container enabled cloud environment. Although [OpenShift Origin](https://www.openshift.com/products/origin) would be the preferred target environment, the solution should not preclude the usage of other container enabled cloud environments.
 
