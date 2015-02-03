@@ -1,24 +1,42 @@
-## WildFly Camel Roadmap
+## WildFly Camel Roadmap (Draft)
 
-[Milestone 2.1.0](https://github.com/wildflyext/wildfly-camel/milestones/2.1.0)
+[Milestone 2.2.0](https://github.com/wildflyext/wildfly-camel/milestones/2.2.0)
 
 This is going to be the next release of the Camel subsystem for WildFly-8.x.
 
-The expected release date is **01-Feb-2015**.
+The expected release date is **01-Apr-2015**.
 
-### Features
+> Roadmap planning ends on 16-Feb-2015
 
-* [#21](../issues/21) Provide camel-atom integration
-* [#22](../issues/22) Provide camel-bindy integration
-* [#23](../issues/23) Provide camel-ftp integration
-* [#24](../issues/24) Provide camel-hl7 integration
-* [#26](../issues/26) Provide camel-mail integration
-* [#27](../issues/27) Provide camel-mina2 integration
-* [#28](../issues/28) Provide camel-mqtt integration
-* [#29](../issues/29) Provide camel-mvel integration
-* [#30](../issues/30) Provide camel-netty integration
-* [#31](../issues/31) Provide camel-ognl integration
-* [#39](../issues/39) Camel Insight integration
-* [#75](../issues/75) OpenShift v3 example
+### Components
+
+* [#32](../issues/32) Provide camel-quartz integration
+* [#33](../issues/33) Provide camel-rss integration
+* [#34](../issues/34) Provide camel-saxon integration
+* [#35](../issues/35) Provide camel-script integration
+* [#36](../issues/36) Provide camel-soap integration
+* [#37](../issues/37) Provide camel-sql integration
+* [#157](../issues/157) Provide camel-servlet integration
+* [#158](../issues/157) Provide camel-http integration
+* [#159](../issues/159) Provide camel-restlet integration
+* [#161](../issues/161) Provide camel-ejb integration
+* [#162](../issues/162) Provide camel-dozer integration
+* [#237](../issues/237) Provide camel-rest integration
+* [#245](../issues/245) Provide camel-file integration
+
+### Other Features
+
+* [#199](../issues/199) Make set of wired camel components configurable
+* [#206](../issues/206) Provide multiple Camel config files per deployment
+* [#233](../issues/233) Make deployed camel context CDI injectable
+* [#234](../issues/234) Add support for camel datamapper
+* [#238](../issues/238) Add support for spring boot annotation processing
+
+### Other Tasks
+
+* [#248](../issues/248) Review and improve JAX-WS example
+* [#249](../issues/249) Review and improve JAX-RS example
+* [#250](../issues/250) Review and improve ActiveMQ/JMS example
+* [#251](../issues/251) Provide comprehensive mail example
 
 Please also have a look at the [whish list](Whishlist), perhaps there is something on it that you would like to see in this release.
