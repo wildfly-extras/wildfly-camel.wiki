@@ -15,7 +15,6 @@ The focus for this release is on integrating the remaining set of camel componen
 * [#33](../issues/33) Provide camel-rss integration
 * [#34](../issues/34) Provide camel-saxon integration
 * [#35](../issues/35) Provide camel-script integration
-* [#36](../issues/36) Provide camel-soap integration
 * [#37](../issues/37) Provide camel-sql integration
 * [#157](../issues/157) Provide camel-servlet integration
 * [#158](../issues/157) Provide camel-http4 integration
