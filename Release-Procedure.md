@@ -37,6 +37,7 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
 2. Prepend relevant changes to the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md)
+3. Add the documentation PDF to the patch docs folder
 3. Prepare the maven release `mvn release:prepare -Dts.all`
 4. Perform the maven release `mvn release:perform -Dts.all`
 5. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
