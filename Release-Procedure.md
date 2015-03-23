@@ -39,7 +39,7 @@ At the end of W2 there are no more issues added to a release. Development contin
 2. Prepend relevant changes to the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md)
 3. Add the documentation PDF to the patch docs folder
 4. Prepare the maven release `mvn release:prepare -Dts.all`
-5. Perform the maven release `mvn release:perform -Dts.all -Ddocker.push -Ddocker.username=docker-hub-user -Ddocker.password=docker-hub-password`
+5. Perform the maven release `mvn release:perform -Dts.all`
 6. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
 7. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in github
 8. Add release notes to the github release
@@ -60,10 +60,9 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 ## Publish the docker images
 
-This is handled by the `docker-maven-plugin` when the `docker.push` profile is activated. A username and password for the [Docker Hub public registry](https://hub.docker.com/) is required for this to be successful. For example, you would pass arguments to Maven as follows:
-```
--Ddocker.push -Ddocker.username=my-docker-hub-username -Ddocker.password=my-docker-hub-password
-```
+1. Build and push the `wildflyext/wildfly-camel:[version]` image
+2. Build and push the `wildflyext/wildfly-camel` image as latest
+3. Build and push the `wildflyext/example-camel-rest` image as latest
 
 ## Announce the release
 
