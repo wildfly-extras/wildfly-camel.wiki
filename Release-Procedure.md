@@ -39,8 +39,8 @@ find . -name "*.md" | xargs sed -i "" "s/wildfly-camel-book\/2.2/wildfly-camel-b
 
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
 2. Prepend relevant changes to the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md)
-3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)(https://github.com/wildfly-extras/wildfly-camel/blob/master/patch/etc/wildfly/docs)
-4. Add the documentation PDF to the [wildfly patch]
+3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
+4. Add the documentation PDF to the [wildfly patch](https://github.com/wildfly-extras/wildfly-camel/blob/master/patch/etc/wildfly/docs)
 5. Prepare the maven release `mvn release:prepare -Dts.all`
 6. Perform the maven release `mvn release:perform -Dts.all`
 7. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
