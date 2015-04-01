@@ -29,7 +29,11 @@ At the end of W2 there are no more issues added to a release. Development contin
 4. Attach the final binaries and publish the book release
 5. Create the next book branch
 6. Set the new book version to that branch
-7. Replace references to the old branch with the next branch (i.e. `git grep "/2.1/"`)
+7. Replace references to the old branch with the next branch 
+
+```
+find . -name "*.md" | xargs sed -i "" "s/wildfly-camel-book\/2.2/wildfly-camel-book\/tree\/2.2.0/"
+```
 
 ## Release the binaries
 
