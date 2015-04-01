@@ -23,13 +23,14 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 ## Release the documentation
 
-1. Align the version on the [documentation frontpage](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/README.md)
+1. Align the version on the [frontpage](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/README.md)
 2. Add the version to the compatibility matrix 
-3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
-4. Attach the final binaries and publish the book release
-5. Create the next book branch
-6. Set the new book version to that branch
-7. Replace references to the old branch with the next branch 
+3. Replace references to the working branch with the tag
+4. Tag the final book revision 
+4. Build the final book and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
+5. Attach the final binaries and publish the book release
+6. Create the next book branch
+7. Set the next book version on the [frontpage](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/README.md)
 
 ```
 find . -name "*.md" | xargs sed -i "" "s/wildfly-camel-book\/2.2/wildfly-camel-book\/tree\/2.2.0/"
