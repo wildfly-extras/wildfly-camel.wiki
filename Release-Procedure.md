@@ -1,8 +1,6 @@
 # Release Procedure
 
-We do a release cycle of approximately eight weeks per minor release.
- 
-To improve the predictability of releases we follow these rules:
+We do a minor release approximately every eight weeks.
 
 ## The release cycle
 
