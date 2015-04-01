@@ -39,13 +39,15 @@ find . -name "*.md" | xargs sed -i "" "s/wildfly-camel-book\/2.2/wildfly-camel-b
 
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
 2. Prepend relevant changes to the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md)
-3. Prepare the maven release `mvn release:prepare -Dts.all`
-4. Perform the maven release `mvn release:perform -Dts.all`
-5. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
-6. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in github
-7. Add release notes to the github release
-8. Attach the wildfly-camel-patch to the github release
-9. Publish the github release
+3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)(https://github.com/wildfly-extras/wildfly-camel/blob/master/patch/etc/wildfly/docs)
+4. Add the documentation PDF to the [wildfly patch]
+5. Prepare the maven release `mvn release:prepare -Dts.all`
+6. Perform the maven release `mvn release:perform -Dts.all`
+7. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
+8. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in github
+9. Add release notes to the github release
+10. Attach the wildfly-camel-patch to the github release
+11. Publish the github release
 
 ## Release the EAP binaries
 
