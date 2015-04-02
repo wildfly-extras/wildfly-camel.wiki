@@ -41,9 +41,9 @@ At the end of W2 there are no more issues added to a release. Development contin
 6. Perform the maven release `mvn release:perform -Dts.all`
 7. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
 8. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
-9. Add release notes to the github release
-10. Attach the wildfly-camel-patch to the github release
-11. Publish the github release
+9. Add release notes to the GitHub release
+10. Attach the wildfly-camel-patch to the GitHub release
+11. Publish the GitHub release
 
 ## Publish the docker images
 
