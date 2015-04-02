@@ -40,10 +40,16 @@ At the end of W2 there are no more issues added to a release. Development contin
 5. Prepare the maven release `mvn release:prepare -Dts.all`
 6. Perform the maven release `mvn release:perform -Dts.all`
 7. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
-8. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in github
+8. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
 9. Add release notes to the github release
 10. Attach the wildfly-camel-patch to the github release
 11. Publish the github release
+
+## Publish the docker images
+
+1. Build and push the `wildflyext/wildfly-camel:[version]` image
+2. Build and push the `wildflyext/wildfly-camel` image as latest
+3. Build and push the `wildflyext/example-camel-rest` image as latest
 
 ## Release the EAP binaries
 
@@ -52,16 +58,10 @@ At the end of W2 there are no more issues added to a release. Development contin
 3. Prepare the EAP maven release `mvn release:prepare -Dts.all`
 4. Perform the EAP maven release `mvn release:perform -Dts.all`
 5. Promote (instead of release) the artefacts in Nexus
-6. Draft a [new release](https://github.com/jboss-fuse/wildfly-camel/releases) in github
+6. Draft a [new release](https://github.com/jboss-fuse/wildfly-camel/releases) in GitHub
 7. Reference the release note from the public release
-8. Attach the wildfly-camel-patch to the github release
-9. Publish the github release
-
-## Publish the docker images
-
-1. Build and push the `wildflyext/wildfly-camel:[version]` image
-2. Build and push the `wildflyext/wildfly-camel` image as latest
-3. Build and push the `wildflyext/example-camel-rest` image as latest
+8. Attach the wildfly-camel-patch to the GitHub release
+9. Publish the GitHub release
 
 ## Announce the release
 
