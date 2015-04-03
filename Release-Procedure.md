@@ -55,13 +55,8 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 1. Rebase the EAP branch on top of the tag
 2. Set the next EAP version (e.g `2.1.0-redhat-640001-SNAPSHOT`)
-3. Prepare the EAP maven release `mvn release:prepare -Dts.all`
-4. Perform the EAP maven release `mvn release:perform -Dts.all`
-5. Promote (instead of release) the artefacts in Nexus
-6. Draft a [new release](https://github.com/jboss-fuse/wildfly-camel/releases) in GitHub
-7. Reference the release note from the public release
-8. Attach the wildfly-camel-patch to the GitHub release
-9. Publish the GitHub release
+
+Release tags are done by perfectus
 
 ## Announce the release
 
