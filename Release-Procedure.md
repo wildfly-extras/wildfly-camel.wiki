@@ -47,9 +47,22 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 ## Publish the docker images
 
-1. Build and push the `wildflyext/wildfly-camel:[version]` image
-2. Build and push the `wildflyext/wildfly-camel` image as latest
-3. Build and push the `wildflyext/example-camel-rest` image as latest
+The Maven build docker profile (activated with -Ddocker) will produce images for:
+
+```
+wildflyext/wildfly-camel:latest
+wildflyext/wildfly-camel:[version]
+wildflyext/example-camel-rest:latest
+```
+
+To push these images (or a selection of them) run the following commands from within the project root directory:
+
+```
+cd docker/etc
+./publish-docker-images.sh
+```
+
+Then follow the prompts to select the image(s) you wish to push to Docker Hub. Once complete, you can verify that everything is as expected by visiting the [wildflyext profile page](https://registry.hub.docker.com/repos/wildflyext/).
 
 ## Release the EAP binaries
 
