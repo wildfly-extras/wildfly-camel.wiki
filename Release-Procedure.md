@@ -58,8 +58,8 @@ wildflyext/example-camel-rest:latest
 To push these images (or a selection of them) run the following commands from within the project root directory:
 
 ```
-cd docker/etc
-./publish-docker-images.sh
+docker tag -f wildflyext/wildfly-camel:2.3.0 wildflyext/wildfly-camel:latest
+docker/etc/publish-docker-images.sh
 ```
 
 Then follow the prompts to select the image(s) you wish to push to Docker Hub. Once complete, you can verify that everything is as expected by visiting the [wildflyext profile page](https://registry.hub.docker.com/repos/wildflyext/).
