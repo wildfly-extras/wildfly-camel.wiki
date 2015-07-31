@@ -64,13 +64,6 @@ docker/etc/publish-docker-images.sh
 
 Then follow the prompts to select the image(s) you wish to push to Docker Hub. Once complete, you can verify that everything is as expected by visiting the [wildflyext profile page](https://registry.hub.docker.com/repos/wildflyext/).
 
-## Release the EAP binaries
-
-1. Rebase the EAP branch on top of the tag
-2. Set the next EAP version (e.g `2.1.0-redhat-640001-SNAPSHOT`)
-
-Release tags are done by perfectus
-
 ## Announce the release
 
 1. Post a message to thecore@redhat.com
