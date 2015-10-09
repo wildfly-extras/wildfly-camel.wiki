@@ -1,8 +1,3 @@
-### User Material
-
-* [Roadmap](Roadmap)
-* [Whishlist](Whishlist)
-
 ### Developer Material
 
 * [Cloud Strategy](Cloud-Strategy)
