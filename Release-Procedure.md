@@ -37,8 +37,8 @@ At the end of W2 there are no more issues added to a release. Development contin
 2. Prepend relevant changes to the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md)
 3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
 camel/blob/master/patch/etc/wildfly/docs)
-4. Prepare the maven release `mvn install release:prepare -Ddocker -Dts.all`
-5. Perform the maven release `mvn release:perform -Ddocker -Dts.all`
+4. Prepare the maven release `mvn clean install release:prepare -Ddocker -Dts.all`
+5. Perform the maven release `mvn clean release:perform -Ddocker -Dts.all`
 6. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
 7. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
 8. Add release notes to the GitHub release
