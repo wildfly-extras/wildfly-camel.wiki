@@ -57,10 +57,9 @@ wildflyext/wildfly-camel:[version]
 wildflyext/example-camel-rest:latest
 ```
 
-To push these images (or a selection of them) run the following commands from within the project root directory:
+To push these images (or a selection of them) run the following command from within the project root directory:
 
 ```
-docker tag -f wildflyext/wildfly-camel:2.3.0 wildflyext/wildfly-camel:latest
 docker/etc/publish-docker-images.sh
 ```
 
