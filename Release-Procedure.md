@@ -25,11 +25,10 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 1. Remove -SNAPSHOT from the version number in book.json
 2. Add the version to the compatibility matrix 
-3. Replace source references to the book branch with the tag
-4. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
-5. Attach the final binaries and publish the book release
-6. Create the next book branch
-7. Set the new book version to that branch by modifying [book.json](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/book.json)
+3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
+4. Attach the final binaries and publish the book release
+5. Create the next book branch
+6. Set the new book version to that branch by modifying [book.json](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/book.json)
 
 ## Release the binaries
 
