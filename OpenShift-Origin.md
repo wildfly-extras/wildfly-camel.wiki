@@ -5,7 +5,7 @@
 Follow the instructions on [Try Origin](https://www.openshift.org). We use the [all-in-one VM](https://www.openshift.org/vm/) approach through a Vagrant VirtualBox VM
 
 ```
-[tdiesler@macbook wildfly-camel]$ vagrant up
+$ vagrant up
 Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Clearing any previously set forwarded ports...
 ==> default: Clearing any previously set network interfaces...
@@ -35,4 +35,12 @@ Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Configuring and enabling network interfaces...
 ==> default: Machine already provisioned. Run `vagrant provision` or use the `--provision`
 ==> default: flag to force provisioning. Provisioners marked to run always will still run.
+```
+
+This should now allow you to ssh into the VirtualBox
+
+```
+$ ssh -p 2222 vagrant@127.0.0.1
+vagrant@127.0.0.1's password: vagrant
+Last login: Mon Feb  8 09:06:26 2016 from 10.0.2.2
 ```
