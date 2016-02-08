@@ -42,6 +42,23 @@ $ ssh -p 2222 vagrant@127.0.0.1
 vagrant@127.0.0.1's password: vagrant
 Last login: Mon Feb  8 09:06:26 2016 from 10.0.2.2
 ```
+and use the OpenShift cmd line client
+
+```
+$ oc login
+Authentication required for https://localhost:8443 (openshift)
+Username: admin
+Password: admin
+Login successful.
+
+You have access to the following projects and can switch between them with 'oc project <projectname>':
+
+  * default (current)
+  * openshift
+  * openshift-infra
+  * sample
+
+Using project "default".
+```
 
 The OpenShift Web Console should be available on: https://10.2.2.2:8443/console
-The default Administrator login is: admin/admin
