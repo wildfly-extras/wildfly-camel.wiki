@@ -68,7 +68,7 @@ The OpenShift Web Console should be available on: https://10.2.2.2:8443/console
 The docker deamon running in the Vagrant VM needs be exposed on the network. For this we add a few deamon options to the original OpenShift environment
 
 ```
-[ec2-user@ip-172-30-0-217 ~]$ cat /etc/sysconfig/docker
+[vagrant@origin ~]$ cat /etc/sysconfig/docker
 # Additional startup options for the Docker daemon
 OPTIONS="-H tcp://127.0.0.1:2375 -H unix:///var/run/docker.sock"
 ```
