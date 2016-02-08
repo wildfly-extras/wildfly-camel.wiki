@@ -42,3 +42,5 @@ $ ssh -p 2222 vagrant@127.0.0.1
 vagrant@127.0.0.1's password: vagrant
 Last login: Mon Feb  8 09:06:26 2016 from 10.0.2.2
 ```
+
+The OpenShift Web Console should be available on: https://10.2.2.2:8443/console
