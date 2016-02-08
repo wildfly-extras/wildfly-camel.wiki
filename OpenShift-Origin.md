@@ -44,3 +44,4 @@ Last login: Mon Feb  8 09:06:26 2016 from 10.0.2.2
 ```
 
 The OpenShift Web Console should be available on: https://10.2.2.2:8443/console
+The default Administrator login is: admin/admin
