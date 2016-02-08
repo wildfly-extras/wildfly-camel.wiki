@@ -62,3 +62,27 @@ Using project "default".
 ```
 
 The OpenShift Web Console should be available on: https://10.2.2.2:8443/console
+
+### Docker access 
+
+The docker deamon running in the Vagrant VM needs be exposed on the network. For this we add a few deamon options to the original OpenShift environment
+
+```
+[ec2-user@ip-172-30-0-217 ~]$ cat /etc/sysconfig/docker
+# Additional startup options for the Docker daemon
+OPTIONS="-H tcp://127.0.0.1:2375 -H unix:///var/run/docker.sock"
+```
+
+On you local machine, setup route to the Vagrant VM
+
+```
+$ sudo cat /etc/hosts
+10.2.2.2    vagrant.origin
+```
+
+and a few Docker related environment variables for the project maven build
+
+```
+export DOCKER_HOST=tcp://vagrant.origin:2375
+export DOCKER_IP=vagrant.origin
+```
