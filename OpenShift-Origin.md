@@ -35,11 +35,10 @@ Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: flag to force provisioning. Provisioners marked to run always will still run.
 ```
 
-This should now allow you to ssh into the VirtualBox
+This should now allow you to ssh into the VM
 
 ```
-$ ssh -p 2222 vagrant@127.0.0.1
-vagrant@127.0.0.1's password: vagrant
+$ vagrant ssh
 Last login: Mon Feb  8 09:06:26 2016 from 10.0.2.2
 ```
 and use the OpenShift cmd line client
