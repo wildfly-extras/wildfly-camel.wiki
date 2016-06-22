@@ -60,7 +60,7 @@ export DOCKER_HOST=tcp://vagrant.origin:2375
 export DOCKER_IP=vagrant.origin
 ```
 
-Port forwarding must be enabled in the generated `Vagrantfile`
+Port forwarding must be enabled in the generated [Vagrantfile](../blob/master/Vagrantfile)
 
 ```
   config.vm.network "forwarded_port", guest: 8080, host: 8080
