@@ -3,6 +3,14 @@
 Follow the instructions on [Try Origin](https://www.openshift.org). We use the [all-in-one VM](https://www.openshift.org/vm/) approach through a Vagrant VirtualBox VM
 
 ```
+$ vagrant init thesteve0/openshift-origin
+```
+
+```
+$ vagrant up
+```
+
+```
 $ vagrant up
 Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Clearing any previously set forwarded ports...
