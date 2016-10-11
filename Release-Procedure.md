@@ -53,7 +53,6 @@ The Maven build docker profile (activated with -Ddocker) will produce images for
 ```
 wildflyext/wildfly-camel:latest
 wildflyext/wildfly-camel:[version]
-wildflyext/example-camel-rest:latest
 ```
 
 To push these images (or a selection of them) run the following command from within the project root directory:
