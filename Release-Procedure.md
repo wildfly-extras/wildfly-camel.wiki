@@ -23,8 +23,8 @@ At the end of W2 there are no more issues added to a release. Development contin
 
 ## Release the documentation
 
-1. Remove -SNAPSHOT from the version number in book.json
-2. Add the version to the compatibility matrix 
+1. Add the version to the compatibility matrix 
+2. Remove -SNAPSHOT from the version number in book.json (in the book editor)
 3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
 4. Attach the final binaries and publish the book release
 5. Create the next book branch
