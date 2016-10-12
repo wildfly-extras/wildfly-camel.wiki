@@ -70,8 +70,7 @@ Then follow the prompts to select the image(s) you wish to push to Docker Hub. O
 3. Post a message to wildfly-dev@lists.jboss.org
 4. Post a message to users@camel.apache.org
 5. Post a message to dev@camel.apache.org
-6. Post a message to https://developer.jboss.org/en/products/fuse
-7. Post a message to https://developer.jboss.org/en/wildfly
-8. Go and have a celebration
+6. Post a message to wildfly-swarm@googlegroups.com
+7. Go and have a celebration
 
-__Note:__ Post individual messages. Do not cross post to multiple forums.
+__Note:__ Post individual messages.
