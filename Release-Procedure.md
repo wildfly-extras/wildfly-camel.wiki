@@ -21,15 +21,6 @@ W8 QA, Docs, Packaging
 
 At the end of W2 there are no more issues added to a release. Development continues in master until we reach code freeze at the end of W6. At the end of W6 there should only be stability or documentation related issues left unresolved. Work unrelated to the release must happen in another branch. Finally we do a maven release from master.
 
-## Release the documentation
-
-1. Add the version to the compatibility matrix 
-2. Remove -SNAPSHOT from the version number in book.json (in the book editor)
-3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
-4. Attach the final binaries and publish the book release
-5. Create the next book branch
-6. Set the new book version to that branch by modifying [book.json](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/book.json)
-
 ## Release the binaries
 
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
@@ -45,6 +36,15 @@ camel/blob/master/patch/etc/wildfly/docs)
 8. Add release notes to the GitHub release
 9. Attach the wildfly-camel-patch to the GitHub release
 10. Publish the GitHub release
+
+## Release the documentation
+
+1. Add the version to the compatibility matrix 
+2. Remove -SNAPSHOT from the version number in book.json (in the book editor)
+3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
+4. Attach the final binaries and publish the book release
+5. Create the next book branch
+6. Set the new book version to that branch by modifying [book.json](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/book.json)
 
 ## Publish the docker images
 
