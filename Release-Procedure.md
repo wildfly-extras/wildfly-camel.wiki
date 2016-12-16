@@ -35,16 +35,8 @@ camel/blob/master/patch/etc/wildfly/docs)
 7. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
 8. Add release notes to the GitHub release
 9. Attach the wildfly-camel-patch to the GitHub release
-10. Publish the GitHub release
-
-## Release the documentation
-
-1. Add the version to the compatibility matrix 
-2. Remove -SNAPSHOT from the version number in book.json (in the book editor)
-3. Build the final GitBook and draft a [book release](https://github.com/wildfly-extras/wildfly-camel-book/releases)
-4. Attach the final binaries and publish the book release
-5. Create the next book branch
-6. Set the new book version to that branch by modifying [book.json](https://github.com/wildfly-extras/wildfly-camel-book/blob/master/book.json)
+10. Attach the wildfly-camel-docs-userguide to the GitHub release
+11. Publish the GitHub release
 
 ## Publish the docker images
 
