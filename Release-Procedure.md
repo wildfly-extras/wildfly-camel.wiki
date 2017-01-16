@@ -38,6 +38,15 @@ camel/blob/master/patch/etc/wildfly/docs)
 10. Attach the wildfly-camel-docs-userguide to the GitHub release
 11. Publish the GitHub release
 
+## Update the project documentation
+
+1. Regenerate the documentation from the release tag
+`asciidoctor -a version=4.5.0 docs/guide/index.adoc`
+2. Sync the generated `docs/guide/index.html` file over to the `gh-pages` branch along with the `images` and `sources` directories
+3. Update `sources/wildfly-camel-imagestream.json` with the new release number
+`sed -i 's/4.4.0/4.5.0/g' sources/wildfly-camel-imagestream.json`
+4. Commit and push changes
+
 ## Publish the docker images
 
 The Maven build docker profile (activated with -Ddocker) will produce images for:
