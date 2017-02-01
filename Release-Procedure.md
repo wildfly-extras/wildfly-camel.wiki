@@ -29,16 +29,16 @@ At the end of W2 there are no more issues added to a release. Development contin
 camel/blob/master/patch/etc/wildfly/docs)
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
 5. Verify that all new features are cover in the user guide
-5. Prepare the release 
+6. Prepare the release 
 `mvn clean install release:prepare -Ddocker -Dts.all`
-6. Perform the release 
+7. Perform the release 
 `mvn clean release:perform -Ddocker -Dts.all`
-7. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
-8. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
-9. Add release notes to the GitHub release
-10. Attach the wildfly-camel-patch to the GitHub release
-11. Attach the wildfly-camel-docs-userguide to the GitHub release
-12. Publish the GitHub release
+8. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
+9. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
+10. Add release notes to the GitHub release
+11. Attach the wildfly-camel-patch to the GitHub release
+12. Attach the wildfly-camel-docs-userguide to the GitHub release
+13. Publish the GitHub release
 
 ## Update the project documentation
 
