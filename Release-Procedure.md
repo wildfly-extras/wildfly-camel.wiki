@@ -47,14 +47,7 @@ camel/blob/master/patch/etc/wildfly/docs)
 
 ## Publish the docker images
 
-The Maven build docker profile (activated with -Ddocker) will produce images for:
-
-```
-wildflyext/wildfly-camel:latest
-wildflyext/wildfly-camel:[version]
-```
-
-To push these images (or a selection of them) run the following command from within the project root directory:
+The Maven build docker profile (activated with -Ddocker) will produce a number of images. To push these images (or a selection of them) run the following command from within the project root directory:
 
 ```
 docker/scripts/publish-docker-images.sh
