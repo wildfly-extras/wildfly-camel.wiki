@@ -30,9 +30,9 @@ camel/blob/master/patch/etc/wildfly/docs)
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
 5. Verify that all new features are cover in the user guide
 6. Prepare the release 
-`mvn clean install release:prepare -Ddocker -Dts.all`
+`mvn release:prepare -Ddocker -Dts.all`
 7. Perform the release 
-`mvn clean release:perform -Ddocker -Dts.all`
+`mvn release:perform -Ddocker -Dts.all`
 8. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
 9. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
 10. Add release notes to the GitHub release
