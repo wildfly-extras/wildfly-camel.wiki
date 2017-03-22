@@ -55,6 +55,8 @@ docker/scripts/publish-docker-images.sh
 
 Then follow the prompts to select the image(s) you wish to push to Docker Hub. Once complete, you can verify that everything is as expected by visiting the [wildflyext profile page](https://registry.hub.docker.com/repos/wildflyext/).
 
+**NOTE:** The `example-camel-rest` docker image referenced from the OpenShift documentation is produced by the [camel-cxf-jaxrs](https://github.com/wildfly-extras/wildfly-camel-examples/tree/master/camel-cxf-jaxrs) example project.
+
 ## Announce the release
 
 1. Post a message to thecore@redhat.com
