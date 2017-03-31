@@ -26,7 +26,6 @@ At the end of W2 there are no more issues added to a release. Development contin
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
 2. Prepend relevant changes to the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md)
 3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
-camel/blob/master/patch/etc/wildfly/docs)
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
 5. Verify that all new features are cover in the user guide
 6. Prepare the release 
