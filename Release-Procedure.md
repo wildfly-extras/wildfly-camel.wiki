@@ -28,6 +28,7 @@ At the end of W2 there are no more issues added to a release. Development contin
 3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
 5. Verify that all new features are cover in the user guide
+6. Verify that that the examples work with the latest snapshot
 6. Prepare the release 
 `mvn release:prepare -Ddocker -Dts.all`
 7. Perform the release 
