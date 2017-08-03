@@ -26,7 +26,6 @@ At the end of W2 there are no more issues added to a release. Development contin
 Verify that the examples work with the latest snapshot
 
 ```
-cp swarm/target/wildfly-camel-swarm-*.tar.gz ../wildfly-swarm/fractions/camel
 cd ../wildfly-camel-examples
 
 vi pom.xml
