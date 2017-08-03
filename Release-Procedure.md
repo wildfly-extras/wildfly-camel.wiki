@@ -50,6 +50,7 @@ vi pom.xml
 
 cd ../..
 mvn clean install -DskipTests
+mvn clean install -Punsupported -pl testsuite/testsuite-camel-cdi,testsuite/testsuite-camel-core,testsuite/testsuite-camel-cxf,testsuite/testsuite-camel-ejb,testsuite/testsuite-camel-jms,testsuite/testsuite-camel-jmx,testsuite/testsuite-camel-jpa,testsuite/testsuite-camel-ognl
 ```
 
 ## Release the binaries
