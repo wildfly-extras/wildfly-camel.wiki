@@ -21,6 +21,24 @@ W8 QA, Docs, Packaging
 
 At the end of W2 there are no more issues added to a release. Development continues in master until we reach code freeze at the end of W6. At the end of W6 there should only be stability or documentation related issues left unresolved. Work unrelated to the release must happen in another branch. Finally we do a maven release from master.
 
+## Verify WildFly-Camel Examples
+
+## Verify WildFly-Swarm
+
+```
+cp swarm/target/wildfly-camel-swarm-*.tar.gz ../wildfly-swarm/fractions/camel
+cd ../wildfly-swarm/fractions/camel
+tar xzf wildfly-camel-swarm-*.tar.gz
+
+vi pom.xml
+     <!-- keep in sync -->
+     <version.wildfly.camel>4.8.0-SNAPSHOT</version.wildfly.camel>
+     <version.apache.camel>2.19.2</version.apache.camel>
+
+cd ../..
+mvn clean install -DskipTests
+```
+
 ## Release the binaries
 
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
