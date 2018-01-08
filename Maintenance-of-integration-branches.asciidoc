@@ -11,7 +11,7 @@ git checkout master
 git reset --hard upstream/master
 mvn clean install -DskipTests
 
-# Push to Camel to your fork to mark which revision you used
+# Push Camel to your fork to mark which revision you used
 git push origin master # origin is git@github.com:${your_github_username}/camel.git
 
 # Rebase WildFly Camel
@@ -32,6 +32,8 @@ git fetch upstream # upstream is git@github.com:wildfly/wildfly.git
 git checkout 11.x # or git checkout -b 11.x upstream/11.x # if done for the first time
 git reset --hard upstream/11.x
 mvn clean install -DskipTests -Prelease
+# Push wildfly to your fork to mark which revision you used
+git push origin master # origin is git@github.com:${your_github_username}/wildfly.git
 
 # Note that fuse-patch depends on wildfly
 cd ../fuse-patch 
@@ -39,6 +41,8 @@ git fetch upstream # upstream is git@github.com:wildfly-extras/fuse-patch.git
 git checkout master
 git reset --hard upstream/master
 mvn clean install -DskipTests
+# Push fuse-patch to your fork to mark which revision you used
+git push origin master # origin is git@github.com:${your_github_username}/wildfly.git
 
 # wildfly-camel depends on both wildfly and fuse-patch
 cd ../wildfly-camel
