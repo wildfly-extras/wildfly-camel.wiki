@@ -33,7 +33,7 @@ git checkout 11.x # or git checkout -b 11.x upstream/11.x # if done for the firs
 git reset --hard upstream/11.x
 mvn clean install -DskipTests -Prelease
 # Push wildfly to your fork to mark which revision you used
-git push origin master # origin is git@github.com:${your_github_username}/wildfly.git
+git push origin 11.x # origin is git@github.com:${your_github_username}/wildfly.git
 
 # Note that fuse-patch depends on wildfly
 cd ../fuse-patch 
