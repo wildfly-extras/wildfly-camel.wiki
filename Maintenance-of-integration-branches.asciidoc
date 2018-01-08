@@ -1,0 +1,22 @@
+Rebases are done weekly, usually on Monday.
+
+== `camel-2.21.x` branch
+
+[source,shell]
+----
+# Build Camel master branch
+cd camel
+git fetch upstream # upstream is git@github.com:apache/camel.git
+git checkout master
+git reset --hard upstream/master
+mvn clean install -DskipTests
+
+# Rebase WildFly Camel
+cd ../wildfly-camel
+git fetch upstream # upstream is git@github.com:wildfly-extras/wildfly-camel.git
+git checkout camel-2.21.x
+git reset --hard upstream/camel-2.21.x
+git rebase upstream/master
+mvn clean install -Dts.all
+----
+
