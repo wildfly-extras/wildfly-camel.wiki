@@ -38,11 +38,11 @@ git push origin 11.x # origin is git@github.com:${your_github_username}/wildfly.
 # Note that fuse-patch depends on wildfly
 cd ../fuse-patch 
 git fetch upstream # upstream is git@github.com:wildfly-extras/fuse-patch.git
-git checkout master
-git reset --hard upstream/master
+git checkout wildfly-11.1.x
+git reset --hard upstream/wildfly-11.1.x
 mvn clean install -DskipTests
 # Push fuse-patch to your fork to mark which revision you used
-git push origin master # origin is git@github.com:${your_github_username}/wildfly.git
+git push origin wildfly-11.1.x # origin is git@github.com:${your_github_username}/wildfly.git
 
 # wildfly-camel depends on both wildfly and fuse-patch
 cd ../wildfly-camel
