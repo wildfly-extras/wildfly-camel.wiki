@@ -46,9 +46,9 @@ git push origin wildfly-11.1.x # origin is git@github.com:${your_github_username
 
 # wildfly-camel depends on both wildfly and fuse-patch
 cd ../wildfly-camel
-git fetch upstream # upstream is git@github.com:wildfly-extras/wildfly-camel.git
 git checkout wildfly-11.x
 git reset --hard upstream/wildfly-11.x
+# make sure upstream/master is at the same revision as when you rebased camel-2.21.x above
 git rebase upstream/master
 mvn clean install -Dts.all
 
