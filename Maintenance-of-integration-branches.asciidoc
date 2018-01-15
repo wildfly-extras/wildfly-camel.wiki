@@ -51,7 +51,7 @@ git reset --hard upstream/wildfly-11.x
 # make sure upstream/master is at the same revision as when you rebased camel-2.21.x above
 git rebase upstream/master
 mvn clean install -Dts.all
-
+git push upstream wildfly-11.x -f
 ----
 
 == `wildfly-12.x`
@@ -82,6 +82,6 @@ git checkout wildfly-12.x
 git reset --hard upstream/wildfly-12.x
 git rebase upstream/master
 mvn clean install -Dts.all
-
+git push upstream wildfly-12.x -f
 ----
 
