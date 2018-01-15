@@ -1,5 +1,30 @@
 Rebases are done weekly, usually on Monday.
 
+== `camel-2.20.x` branch
+
+[source,shell]
+----
+# Build Camel master branch
+cd camel
+git fetch upstream # upstream is git@github.com:apache/camel.git
+git checkout camel-2.20.x
+git reset --hard upstream/camel-2.20.x
+mvn clean install -DskipTests
+
+# Push Camel to your fork to mark which revision you used
+git push origin camel-2.20.x # origin is git@github.com:${your_github_username}/camel.git
+
+# Rebase WildFly Camel
+cd ../wildfly-camel
+git fetch upstream # upstream is git@github.com:wildfly-extras/wildfly-camel.git
+git checkout camel-2.20.x
+git reset --hard upstream/camel-2.20.x
+git rebase upstream/master
+mvn clean install -Dts.all
+
+git push upstream camel-2.20.x -f
+----
+
 == `camel-2.21.x` branch
 
 [source,shell]
@@ -21,6 +46,8 @@ git checkout camel-2.21.x
 git reset --hard upstream/camel-2.21.x
 git rebase upstream/master
 mvn clean install -Dts.all
+
+git push upstream camel-2.21.x -f
 ----
 
 == `wildfly-11.x`
