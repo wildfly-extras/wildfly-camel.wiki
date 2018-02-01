@@ -33,26 +33,6 @@ vi pom.xml
 
 mvn clean install
 ```
-
-## Verify WildFly-Swarm
-
-Verify that WildFly-Swarm works with the latest snapshot
-
-```
-cp swarm/target/wildfly-camel-swarm-*.tar.gz ../wildfly-swarm/fractions/camel
-cd ../wildfly-swarm/fractions/camel
-tar xzf wildfly-camel-swarm-*.tar.gz
-
-vi pom.xml
-     <!-- keep in sync -->
-     <version.wildfly.camel>4.8.0-SNAPSHOT</version.wildfly.camel>
-     <version.apache.camel>2.19.2</version.apache.camel>
-
-cd ../..
-mvn clean install -DskipTests
-mvn clean install -Punsupported -pl testsuite/testsuite-camel-cdi,testsuite/testsuite-camel-core,testsuite/testsuite-camel-cxf,testsuite/testsuite-camel-ejb,testsuite/testsuite-camel-jms,testsuite/testsuite-camel-jmx,testsuite/testsuite-camel-jpa,testsuite/testsuite-camel-ognl
-```
-
 ## Release the binaries
 
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
