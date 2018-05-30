@@ -11,7 +11,7 @@ set -x
 set -e
 
 
-LOCAL_MAVEN_REPO=/home/data/m2/repository
+LOCAL_MAVEN_REPO=~/.m2/repository
 
 version="$(xmllint --xpath '/*[local-name()="project"]/*[local-name()="version"]/text()' pom.xml)"
 find ${LOCAL_MAVEN_REPO}/org/apache/camel -type d -name "${version}" -exec rm -Rf {} +
