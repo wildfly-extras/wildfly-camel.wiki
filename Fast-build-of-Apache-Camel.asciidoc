@@ -7,6 +7,10 @@ Let's call it `fast-camel-build.sh`.
 ----
 #!/bin/bash
 
+# A script that builds only the parts of Camel that WildFly Camel depends on
+# thus saving some time.
+# I should be run in the root of Camel source tree
+
 set -x
 set -e
 
@@ -15,8 +19,6 @@ LOCAL_MAVEN_REPO=~/.m2/repository
 
 version="$(xmllint --xpath '/*[local-name()="project"]/*[local-name()="version"]/text()' pom.xml)"
 find ${LOCAL_MAVEN_REPO}/org/apache/camel -type d -name "${version}" -exec rm -Rf {} +
-
-mvn --no-snapshot-updates org.apache.maven.plugins:maven-help-plugin:2.1.1:evaluate -Dexpression=project.version 
 
 mvn --no-snapshot-updates clean install -Dmaven.test.skip=true -pl parent,tooling,tooling/parent,tooling/maven,tooling/spi-annotations,tooling/json-simple-ordered,tooling/apt,tooling/maven/camel-package-maven-plugin,tooling/maven/camel-eip-documentation-enricher-maven-plugin,tooling/maven/camel-api-component-maven-plugin -am -Denforcer.skip=true
 
