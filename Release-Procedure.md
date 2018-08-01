@@ -71,11 +71,10 @@ Then follow the prompts to select the image(s) you wish to push to Docker Hub. O
 
 ## Announce the release
 
-1. Post a message to thecore@redhat.com
-2. Post a message to fuse-engineering@redhat.com
-3. Post a message to wildfly-dev@lists.jboss.org
-4. Post a message to users@camel.apache.org
-5. Post a message to dev@camel.apache.org
-6. Go and have a celebration
+1. Post a message to fuse-engineering@redhat.com
+2. Post a message to wildfly-dev@lists.jboss.org
+3. Post a message to users@camel.apache.org
+4. Post a message to dev@camel.apache.org
+5. Go and have a celebration
 
 __Note:__ Post individual messages.
