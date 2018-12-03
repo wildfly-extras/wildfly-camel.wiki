@@ -39,7 +39,7 @@ mvn clean install
 2. Prepend relevant changes to the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md)
 3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
-5. Verify that all new features are cover in the user guide
+5. Verify that all new features are covered in the user guide
 6. Prepare the release 
 `mvn release:prepare -Ddocker -Dts.all`
 7. Perform the release 
