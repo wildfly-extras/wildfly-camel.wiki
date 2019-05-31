@@ -36,7 +36,7 @@ mvn clean install
 ## Release the binaries
 
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
-2. Generate the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md) `mvn clean install -pl docs -Drelease`
+2. Generate the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md) `mvn clean install -f docs -Drelease`
 3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
 5. Verify that all new features are covered in the user guide
