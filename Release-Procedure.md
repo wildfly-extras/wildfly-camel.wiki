@@ -41,7 +41,7 @@ mvn clean install
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
 5. Verify that all new features are covered in the user guide
 6. Prepare the release 
-`mvn release:prepare -Ddocker -Dts.all`
+`mvn release:prepare -Ddocker -Dts.all -DdevelopmentVersion=...`
 7. Perform the release 
 `mvn release:perform -Ddocker -Dts.all`
 8. Prepare/Release the wildfly-camel-examples
