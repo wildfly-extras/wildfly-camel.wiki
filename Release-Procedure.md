@@ -1,26 +1,5 @@
 # Release Procedure
 
-We do a minor release approximately every eight weeks.
-
-## The release cycle
-
-```
----------------------------------
-W1
-W2 Define set of issues
-----------------------------------
-W3
-W4
-W5
-W6 Work on issues
-----------------------------------
-W7
-W8 QA, Docs, Packaging
-----------------------------------
-```
-
-At the end of W2 there are no more issues added to a release. Development continues in master until we reach code freeze at the end of W6. At the end of W6 there should only be stability or documentation related issues left unresolved. Work unrelated to the release must happen in another branch. Finally we do a maven release from master.
-
 ## Verify WildFly-Camel Examples
 
 Verify that the examples work with the latest snapshot
