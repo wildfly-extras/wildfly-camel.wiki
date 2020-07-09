@@ -18,18 +18,19 @@ mvn clean install
 2. Generate the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md) `mvn clean install -f docs -Drelease`
 3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
 4. Add the release to the [compatibility matrix](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/guide/start/compatibility.adoc) in the user guide
-5. Verify that all new features are covered in the user guide
-6. Prepare the release 
+5. Verify that the examples work with the latest snapshot
+6. Verify that all new features are covered in the user guide
+7. Prepare the release 
 `mvn release:prepare -Ddocker -Dts.all -DdevelopmentVersion=...`
-7. Perform the release 
+8. Perform the release 
 `mvn release:perform -Ddocker -Dts.all`
-8. Prepare/Release the wildfly-camel-examples
-9. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
-10. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
-11. Add release notes to the GitHub release
-12. Attach the wildfly-camel-patch to the GitHub release
-13. Attach the wildfly-camel-docs-userguide to the GitHub release
-14. Publish the GitHub release
+9. Prepare/Release the wildfly-camel-examples
+10. Release the artefacts in the [Nexus Repository](https://repository.jboss.org/nexus)
+11. Draft a [new release](https://github.com/wildfly-extras/wildfly-camel/releases) in GitHub
+12. Add release notes to the GitHub release
+13. Attach the wildfly-camel-patch to the GitHub release
+14. Attach the wildfly-camel-docs-userguide to the GitHub release
+15. Publish the GitHub release
 
 ## Update the project documentation
 
