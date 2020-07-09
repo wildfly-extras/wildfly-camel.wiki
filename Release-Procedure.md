@@ -1,19 +1,5 @@
 # Release Procedure
 
-## Verify WildFly-Camel Examples
-
-Verify that the examples work with the latest snapshot
-
-```
-cd ../wildfly-camel-examples
-
-vi pom.xml
-     <version.wildfly.camel>4.8.0-SNAPSHOT</version.wildfly.camel>
-
-mvn clean install
-```
-## Release the binaries
-
 1. Close the issue [milestone](https://github.com/wildfly-extras/wildfly-camel/milestones)
 2. Generate the [changelog](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/Changelog.md) `mvn clean install -f docs -Drelease`
 3. Write the [release notes](https://github.com/wildfly-extras/wildfly-camel/blob/master/docs/ReleaseNotes.md)
